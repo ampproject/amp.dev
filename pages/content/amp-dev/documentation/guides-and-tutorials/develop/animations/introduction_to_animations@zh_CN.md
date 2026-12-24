@@ -20,7 +20,7 @@ author: CrystalOnScript
 
 - 组件要以动画形式呈现的元素，或者 `selector`。
 - [时间属性](/content/amp-dev/documentation/components/reference/amp-animation.md#timing-properties)
-- [關鍵幀](/content/amp-dev/documentation/components/reference/amp-animation.md#keyframes)
+- [关键帧](/content/amp-dev/documentation/components/reference/amp-animation.md#keyframes)
 - [触发器](/content/amp-dev/documentation/components/reference/amp-animation.md#triggering-animation)
 
 ```
