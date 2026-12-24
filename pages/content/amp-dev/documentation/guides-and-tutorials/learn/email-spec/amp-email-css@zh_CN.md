@@ -59,7 +59,7 @@ AMP 电子邮件中**不**支持外部样式表。
 - [通配选择器](https://developer.mozilla.org/en-US/docs/Web/CSS/Universal_selectors) `*`
 - [属性选择器](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors) `[attr=value]`
 
-### 连结符 <a name="combinators"></a>
+### 结合符 <a name="combinators"></a>
 
 - [相邻同级结合符](https://developer.mozilla.org/en-US/docs/Web/CSS/Adjacent_sibling_combinator) `A + B`
 - [通用同级结合符](https://developer.mozilla.org/en-US/docs/Web/CSS/General_sibling_combinator) `A ~ B`
